@@ -1,4 +1,4 @@
-# Olá, sou  Pedro Cavalcante Sanches
+# Olá, sou  Pedro Sanches
  
 Estudante de Engenharia de Software na FACOM/UFMS, atualmente sou estagiário AWS AI FDE na AI/R.
  
